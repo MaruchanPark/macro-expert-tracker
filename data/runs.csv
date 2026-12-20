@@ -3,3 +3,4 @@ run_no,run_date,period_start,period_end,status,items,notes
 2,2026-11-29T09:30:00Z,2026-11-23T03:45:00Z,2026-11-29T09:02:20Z,success,6,6 items from 5 experts; 0 catalog rows (all short news items)
 3,2026-12-06T09:30:00Z,2026-11-29T09:02:20Z,2026-12-06T09:01:35Z,success,8,8 items from 6 experts; 0 catalog rows (all news/interview items)
 4,2026-12-13T09:30:00Z,2026-12-06T09:01:35Z,2026-12-13T09:01:47Z,success,11,11 items from 7 experts; 0 catalog rows (all news/interview items)
+5,2026-12-20T09:30:00Z,2026-12-13T09:01:47Z,2026-12-20T09:01:39Z,success,11,11 items from 7 experts; 2 catalog rows (Rogoff and Roubini Project Syndicate pieces)
